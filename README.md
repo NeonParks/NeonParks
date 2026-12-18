@@ -1,16 +1,17 @@
-## Hi there 👋
+# Sup, I'm NeonParks
 
-<!--
-**NeonParks/NeonParks** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Freelance developer · conversational Ukrainian
 
-Here are some ideas to get you started:
+### Toolbox
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Rust, C++, Go & PostgreSQL, SQL & PostgreSQL, PHP
+
+### Spoken languages
+
+- Speaks Polish, Bulgarian & a bit of Serbian
+
+### Quick intro
+
+- 🎯 Interested in open source and APIs
+- 🔭 Currently building a notes app
+- 🌱 Learning Polish and Turkish
